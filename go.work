@@ -1,7 +1,6 @@
 go 1.27.1
 
 use (
-	./00flow/unilangunichip/chipisa
 	./00flow/unilangunichip/flatast
 	./00flon/00flon-attestation
 	./00flon/00flon-info

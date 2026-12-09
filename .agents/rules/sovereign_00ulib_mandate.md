@@ -38,6 +38,8 @@
 
 ## Tiered Acyclic Module Topology (Must Never Cycle)
 
+> **Option A Roadmap Reference:** [plinth-single-door-architecture.md](file:///C:/aCogSpaceSeed/000ALL/cognition/00000-knowledge-foundations/120-system-architecture/plinth-single-door-architecture.md). During Stages 1–4 (while reverse Tier 1 dependencies in `plinth-core` and `plinth-hal` are removed), Tier 1 `00ulib` continues targeting `pal` (`Tier -1`); starting Stage 5, all host-backed `00ulib` libraries target `plinth-core` as Plinth's sole external door, while pure compute (`00ulib` Tier 0) remains dependency-free below `plinth-core`.
+
 1. **Tier -1:** `00flow/plinth/pal` (`pal/net`, `pal/entropy`, `pal/fs`, `pal/clock`, `pal/proc`) — zero external `sov.fleet/*` dependencies.
 2. **Tier 0A:** `00ulib/wire/sovwire`, `00ulib/substrate/fastconv`, `00ulib/substrate/fastbytes`, `00ulib/substrate/fastlog`, `00ulib/substrate/fastcrypto` (`Sum*`, `ConstantTimeEqual`, `FillEntropy`, `eccurve`, `x509slab`, `keyhygiene`). `fastcrypto` MUST NEVER import `sov.fleet/crypto/*`.
 3. **Tier 0B:** `00ulib/crypto/*` (`sovkdf`, `sovaead`, `sovecdh`, `sovecdsa`, `soveddsa`, `sovrsa`, `sovargon2`, `sovmerkle`) — may import Tier -1 `pal/entropy` and Tier 0A `fastconv`/`fastcrypto/eccurve`.
