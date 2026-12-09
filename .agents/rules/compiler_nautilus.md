@@ -13,6 +13,7 @@
 3. **LINEAR MEMORY INDEXING OVER PLINTH:** Code must be written with clean, natural, idiomatic Go data structures and linear memory indexing over raw Plinth memory slices (`as.Bytes()`).
 4. **COMPILER-DRIVEN OPTIMIZATION:** The Nautilus Sovereign Three-Border Compiler (`nautilus.exe`) automatically detects the host workstation chip architecture (Zen 4 AVX-512, Intel AVX2, ARM NEON), optimizes struct layout and cacheline alignment, analyzes loop dependencies, fuses micro-architectural registers, and emits optimal vectorization.
 5. **NEVER INSPECT PRODUCED BINARY ARTIFACTS:** Compiled `*.b1.mir` files (`WB1M`), like `*.exe` files and `*.qdag.bin` files, are produced binary build outputs and must NEVER be examined with `read_file`, `view_file`, or text inspection utilities (`cat`, `head`, `tail`, `grep`).
+6. **GRAMMAR-CONTROLLED BORDER 1 & FREEZE RATCHET:** Never add Go-specific lowering hacks or grow legacy `border1/go_pure_*.go` / `go_common_*.go` files, and never expand `grammar-ur/parsergen/pure_emitter.go`'s hardcoded `pureGoParserBody` template. Enforced by `TestBorder1LegacyGoPureFreezeRatchet` and `TestParsergenPureGoTemplateFreezeRatchet`. All syntax changes belong in `.webnf` + language-agnostic `grammar-ur` codegen; operator lowering (`SubOpAbs`, etc.) belongs in language-agnostic Border 2/Border 3.
 </hard_invariants>
 
 ---
@@ -29,8 +30,8 @@ Border 3 (Backend Scheduler)   --> Native Silicon Machine Code      [Language: A
 1. **Border 1 — Language Known, Chip Agnostic (`border1/`):** Lowers 1,042+ source dialects into non-recursive, flat-block 128-bit `Instruction128` Macro-IR (`WIR1`). Strictly forbidden from importing chip target metadata (`grammar-chip`, `targets`, `chelm`).
 2. **Border 2 — Language Agnostic, Chip Agnostic (`border2/`):** Applies 40 Archimedean Strength-Reduction Laws, Nine-Field Langlands E-Graph equality saturation (pointer-free `ENode`), Dead-WAW register elimination, and Sethi-Ullman / Ershov topological cut-width canonicalization over a zero-pointer `FlatDAG`. Strictly forbidden from importing `grammar-language`, `grammar-chip`, `targets`, or `chelm`.
 3. **Border 3 — Language Agnostic, Chip Known (`border3/`):**
-   - **Default Engine:** Deterministic Zero-Pointer `FlatDAG` Negative-Late PERT (`NL-PERT`) Instruction Scheduler with **CDC 6000/7000 `FTN` Topological Register-Availability Pressure Control ($R_{\max}$)**, using target `chipgrammar` pipeline latencies, cross-die penalties, and hardware pipe counts (`target.TotalPipes`) for sub-15ms builds.
-   - **Deep Tuning Engine (`-opt=max`):** Cycle-accurate genetic autotuner `CHELM` seeded by the `NL-PERT` schedule, with optional SACP GPU VM offloading when arbitrage is positive.
+   - **Default Engine:** Deterministic Zero-Pointer `FlatDAG` Negative-Late PERT (`NL-PERT`) Instruction Scheduler (`-nlpert=off|peephole|reorder|full`, `-nlpert-cpu`) with **CDC 6000/7000 `FTN` Topological Register-Availability Pressure Control ($R_{\max}$)**, using target `chipgrammar` pipeline latencies, cross-die penalties, and hardware pipe counts (`target.TotalPipes`).
+   - **Deterministic Ablation & Analytical Oracle:** Four-arm NL-PERT scheduling (`-nlpert=off|peephole|reorder|full`, `-nlpert-cpu`) replaces legacy genetic `CHELM` autotuning; `chelm` is strictly a read-only cycle-accurate emulator/oracle for attestation and diagnostics.
 4. **Disaggregated State Preservation:** Intermediate states between borders are serialized via pure Go binary codecs (`wire.SerializeMacroIR` = `WIR1`, `wire.SerializeVMIR` = `WVM1`), enabling border-by-border execution and verification.
 </border_architecture>
 
@@ -43,7 +44,7 @@ Border 3 (Backend Scheduler)   --> Native Silicon Machine Code      [Language: A
 | :--- | :--- |
 | Build Workspace via Nautilus | `C:\aCogSpaceSeed\00flow\forge\96000-internal-executables\realize.exe -workspace <name>` |
 | Staged Non-Stranding Build | `realize.exe -workspace <name> -stage-only` |
-| Deep Genetic Tuning | `realize.exe -workspace <name> -opt=max` |
+| Deterministic NL-PERT Scheduling | `nautilus.exe -workspace <path> -nlpert-cpu -nlpert=full` |
 | Differential A/B Benchmark | `realize.exe -workspace <name> -ab` |
 | Fixed-Point Self-Hosting | `nautilus2.exe -workspace 00flow/nautilus2` |
 </toolchain_decision_matrix>
