@@ -149,6 +149,7 @@ use (
 	./00flow/plinth/plinth-conduit
 	./00flow/plinth/plinth-core
 	./00flow/plinth/plinth-info
+	./00flow/plinth/plinth-private
 	./00flow/plinth/plinth-substrate
 	./00flow/plinth/polyaccum
 	./00flow/plinth/posix
@@ -339,6 +340,7 @@ use (
 	./00ulib/substrate/galois
 	./00ulib/substrate/net
 	./00ulib/substrate/primitives
+	./00ulib/substrate/purecrypto
 	./00ulib/substrate/sovmod
 	./00ulib/substrate/substrate-attestation
 	./00ulib/substrate/substrate-core
