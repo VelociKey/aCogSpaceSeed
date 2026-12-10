@@ -138,6 +138,7 @@ use (
 	./00flow/plinth/basics
 	./00flow/plinth/dast-suite
 	./00flow/plinth/desktop
+	./00flow/plinth/fal
 	./00flow/plinth/filesystem
 	./00flow/plinth/hal
 	./00flow/plinth/hub
