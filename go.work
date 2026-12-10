@@ -1,6 +1,7 @@
 go 1.27.1
 
 use (
+	./00flow/plinth/plinth-grammar
 	./00flow/unilangunichip/flatast
 	./00flon/00flon-attestation
 	./00flon/00flon-info
@@ -149,6 +150,7 @@ use (
 	./00flow/plinth/plinth-attestation
 	./00flow/plinth/plinth-conduit
 	./00flow/plinth/plinth-core
+	./00flow/plinth/plinth-grammar
 	./00flow/plinth/plinth-info
 	./00flow/plinth/plinth-private
 	./00flow/plinth/plinth-substrate
