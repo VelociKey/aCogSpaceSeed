@@ -203,7 +203,6 @@ use (
 	./00flow/unilangunichip/nautilus
 	./00flow/unilangunichip/nontrivial
 	./00flow/unilangunichip/orchestrator-weaver
-	./00flow/unilangunichip/recovery
 	./00flow/unilangunichip/unilangunichip-attestation
 	./00flow/unilangunichip/unilangunichip-info
 	./00flow/unilangunichip/whelm
@@ -476,7 +475,6 @@ replace (
 	sov.fleet/unilangunichip/grammar-ur v0.0.0 => C:\aCogSpaceSeed\00flow\unilangunichip\grammar-ur
 	sov.fleet/unilangunichip/grammar-use v0.0.0 => C:\aCogSpaceSeed\00flow\unilangunichip\grammar-use
 	sov.fleet/unilangunichip/nontrivial v0.0.0 => C:\aCogSpaceSeed\00flow\unilangunichip\nontrivial
-	sov.fleet/unilangunichip/recovery v0.0.0 => C:\aCogSpaceSeed\00flow\unilangunichip\recovery
 	sov.fleet/unilangunichip/whelm v0.0.0 => C:\aCogSpaceSeed\00flow\unilangunichip\whelm
 	sov.fleet/wellvm => C:\aCogSpaceSeed\00flow\unilangunichip\macroir
 	sov.fleet/white3 v0.0.0 => C:\aCogSpaceSeed\00flow\white3
