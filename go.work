@@ -1,6 +1,7 @@
 go 1.27.1
 
 use (
+	./00ulib/substrate/hostos
 	./00flow/plinth/plinth-grammar
 	./00flow/unilangunichip/flatast
 	./00flon/00flon-attestation
