@@ -337,7 +337,6 @@ use (
 	./00ulib/math/tannakian
 	./00ulib/math/transforms
 	./00ulib/substrate/addressspace
-	./00ulib/substrate/arena
 	./00ulib/substrate/blake3
 	./00ulib/substrate/cas
 	./00ulib/substrate/codecs
@@ -353,6 +352,7 @@ use (
 	./00ulib/substrate/net
 	./00ulib/substrate/primitives
 	./00ulib/substrate/purecrypto
+	./00ulib/substrate/scratchscope
 	./00ulib/substrate/sovmod
 	./00ulib/substrate/substrate-attestation
 	./00ulib/substrate/substrate-core
