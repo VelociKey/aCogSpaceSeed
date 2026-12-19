@@ -362,7 +362,6 @@ use (
 	./00ulib/wire/wire-attestation
 	./00ulib/wire/wire-core
 	./00ulib/wire/wire-info
-	./00xper/xvkey-git
 )
 
 replace (
@@ -480,5 +479,4 @@ replace (
 	sov.fleet/unilangunichip/whelm v0.0.0 => C:\aCogSpaceSeed\00flow\unilangunichip\whelm
 	sov.fleet/wellvm => C:\aCogSpaceSeed\00flow\unilangunichip\macroir
 	sov.fleet/white3 v0.0.0 => C:\aCogSpaceSeed\00flow\white3
-	sov.fleet/xvkey-git v0.0.0 => ./00xper/xvkey-git
 )
