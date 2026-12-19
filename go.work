@@ -1,6 +1,12 @@
 go 1.27.1
 
 use (
+	./00xper/taxcalculation/tax-engine
+	./00xper/taxcalculation/rooftop-resolver
+	./00xper/taxcalculation/tax-grammar
+	./00xper/taxcalculation/tax-ingest
+	./00xper/taxcalculation/taxcalculation-attestation
+	./00xper/taxcalculation/taxcalculation-info
 	./00ulib/substrate/hostos
 	./00flow/plinth/plinth-grammar
 	./00flow/unilangunichip/flatast
@@ -340,6 +346,7 @@ use (
 	./00ulib/substrate/fasthash
 	./00ulib/substrate/fastlog
 	./00ulib/substrate/fastsort
+	./00ulib/substrate/fasttime
 	./00ulib/substrate/galois
 	./00ulib/substrate/net
 	./00ulib/substrate/primitives
