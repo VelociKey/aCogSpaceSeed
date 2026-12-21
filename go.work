@@ -2,12 +2,31 @@ go 1.27.1
 
 use (
 	./00ulib/substrate/archive
+	./00xper/aplum
+	./00xper/aplum-attestation
+	./00xper/aplum-germinate
+	./00xper/aplum-grow
+	./00xper/aplum-host
+	./00xper/aplum-pricing
+	./00xper/aplum-relay
+	./00xper/purchaseinfo-validation
 	./00xper/taxcalculation/tax-engine
 	./00xper/taxcalculation/rooftop-resolver
 	./00xper/taxcalculation/tax-grammar
 	./00xper/taxcalculation/tax-ingest
 	./00xper/taxcalculation/taxcalculation-attestation
 	./00xper/taxcalculation/taxcalculation-info
+	./00xper/velocikey-portal
+	./00xper/velocikey-saas
+	./00xper/vendorsandbox/braintree-sandbox
+	./00xper/vendorsandbox/mercury-sandbox
+	./00xper/vendorsandbox/sandbox-contract
+	./00xper/vendorsandbox/stripe-sandbox
+	./00xper/vendorsandbox/vendorsandbox-attestation
+	./00xper/vendorsandbox/vendorsandbox-info
+	./00xper/wrapbraintree
+	./00xper/wrapmercury
+	./00xper/wrapstripe
 	./00ulib/substrate/hostos
 	./00flow/plinth/plinth-grammar
 	./00flow/unilangunichip/flatast

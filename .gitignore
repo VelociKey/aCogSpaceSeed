@@ -252,6 +252,9 @@ hydrationcache/
 !/00xper/unify-unity/
 /00xper/unify-unity/*
 !/00xper/unify-unity/.gitkeep
+!/00xper/vendorsandbox/
+/00xper/vendorsandbox/*
+!/00xper/vendorsandbox/.gitkeep
 
 /01open/*
 !/01open/.gitkeep

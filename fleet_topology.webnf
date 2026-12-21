@@ -1951,6 +1951,51 @@ silo 00xper {
         }
     }
 
+    # --- Family: vendorsandbox (6 workspaces) ---
+    family vendorsandbox {
+        github_repo = "VelociKey/vendorsandbox" ;
+        attestation_workspace = "vendorsandbox-attestation" ;
+        status = active ;
+
+        workspace vendorsandbox-info {
+            qualified_name = "vendorsandbox/vendorsandbox-info" ;
+            rel_path = "00xper/vendorsandbox/vendorsandbox-info" ;
+            module_path = "sov.fleet/vendorsandbox-info" ;
+            buildable = true ;
+        }
+        workspace sandbox-contract {
+            qualified_name = "vendorsandbox/sandbox-contract" ;
+            rel_path = "00xper/vendorsandbox/sandbox-contract" ;
+            module_path = "sov.fleet/vendorsandbox-contract" ;
+            buildable = true ;
+        }
+        workspace stripe-sandbox {
+            qualified_name = "vendorsandbox/stripe-sandbox" ;
+            rel_path = "00xper/vendorsandbox/stripe-sandbox" ;
+            module_path = "sov.fleet/stripe-sandbox" ;
+            buildable = true ;
+        }
+        workspace braintree-sandbox {
+            qualified_name = "vendorsandbox/braintree-sandbox" ;
+            rel_path = "00xper/vendorsandbox/braintree-sandbox" ;
+            module_path = "sov.fleet/braintree-sandbox" ;
+            buildable = true ;
+        }
+        workspace mercury-sandbox {
+            qualified_name = "vendorsandbox/mercury-sandbox" ;
+            rel_path = "00xper/vendorsandbox/mercury-sandbox" ;
+            module_path = "sov.fleet/mercury-sandbox" ;
+            buildable = true ;
+        }
+        workspace vendorsandbox-attestation {
+            qualified_name = "vendorsandbox/vendorsandbox-attestation" ;
+            rel_path = "00xper/vendorsandbox/vendorsandbox-attestation" ;
+            module_path = "sov.fleet/vendorsandbox-attestation" ;
+            buildable = true ;
+            tag = "attestation" ;
+        }
+    }
+
     # --- Pseudo-Family: antigravity (5 workspaces) ---
     workspace antigravity-sdk-go {
         qualified_name = "antigravity-sdk-go" ;
@@ -2946,6 +2991,24 @@ silo 00xper {
         qualified_name = "wraith" ;
         rel_path = "00xper/wraith" ;
         module_path = "sov.fleet/wraith" ;
+        buildable = true ;
+    }
+    workspace wrapbraintree {
+        qualified_name = "wrapbraintree" ;
+        rel_path = "00xper/wrapbraintree" ;
+        module_path = "sov.fleet/wrapbraintree" ;
+        buildable = true ;
+    }
+    workspace wrapmercury {
+        qualified_name = "wrapmercury" ;
+        rel_path = "00xper/wrapmercury" ;
+        module_path = "sov.fleet/wrapmercury" ;
+        buildable = true ;
+    }
+    workspace wrapstripe {
+        qualified_name = "wrapstripe" ;
+        rel_path = "00xper/wrapstripe" ;
+        module_path = "sov.fleet/wrapstripe" ;
         buildable = true ;
     }
     workspace xray {
