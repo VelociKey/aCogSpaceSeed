@@ -1,6 +1,13 @@
 go 1.27.1
 
 use (
+	./00xper/xpercloud/applicationsales
+	./00xper/xpercloud/xpercloud-kit
+	./00xper/xpercloud/xpercloud-info
+	./00xper/xpercloud/xpercloud-attestation
+	./00xper/vendorexploration/stripe
+	./00xper/vendorexploration/vendorexploration-attestation
+	./00xper/vendorexploration/vendorexploration-info
 	./00ulib/substrate/archive
 	./00xper/aplum
 	./00xper/aplum-attestation
