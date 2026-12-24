@@ -1,42 +1,6 @@
 go 1.27.1
 
 use (
-	./00xper/xpercloud/applicationsales
-	./00xper/xpercloud/xpercloud-kit
-	./00xper/xpercloud/xpercloud-info
-	./00xper/xpercloud/xpercloud-attestation
-	./00xper/vendorexploration/stripe
-	./00xper/vendorexploration/vendorexploration-attestation
-	./00xper/vendorexploration/vendorexploration-info
-	./00ulib/substrate/archive
-	./00xper/aplum
-	./00xper/aplum-attestation
-	./00xper/aplum-germinate
-	./00xper/aplum-grow
-	./00xper/aplum-host
-	./00xper/aplum-pricing
-	./00xper/aplum-relay
-	./00xper/purchaseinfo-validation
-	./00xper/taxcalculation/tax-engine
-	./00xper/taxcalculation/rooftop-resolver
-	./00xper/taxcalculation/tax-grammar
-	./00xper/taxcalculation/tax-ingest
-	./00xper/taxcalculation/taxcalculation-attestation
-	./00xper/taxcalculation/taxcalculation-info
-	./00xper/velocikey-portal
-	./00xper/velocikey-saas
-	./00xper/vendorsandbox/braintree-sandbox
-	./00xper/vendorsandbox/mercury-sandbox
-	./00xper/vendorsandbox/sandbox-contract
-	./00xper/vendorsandbox/stripe-sandbox
-	./00xper/vendorsandbox/vendorsandbox-attestation
-	./00xper/vendorsandbox/vendorsandbox-info
-	./00xper/wrapbraintree
-	./00xper/wrapmercury
-	./00xper/wrapstripe
-	./00ulib/substrate/hostos
-	./00flow/plinth/plinth-grammar
-	./00flow/unilangunichip/flatast
 	./00flon/00flon-attestation
 	./00flon/00flon-info
 	./00flon/ingress/ingress-attestation
@@ -55,6 +19,7 @@ use (
 	./00floo/afflume/afflume-attestation
 	./00floo/afflume/afflume-engine
 	./00floo/afflume/afflume-info
+	./00floo/afflume/afflume-receptors
 	./00floo/afflume/realization
 	./00floo/commerce/commerce-attestation
 	./00floo/commerce/commerce-banking
@@ -219,6 +184,7 @@ use (
 	./00flow/unilangunichip/checkborder1
 	./00flow/unilangunichip/chelm
 	./00flow/unilangunichip/chipisa
+	./00flow/unilangunichip/flatast
 	./00flow/unilangunichip/grammar-chip
 	./00flow/unilangunichip/grammar-data
 	./00flow/unilangunichip/grammar-language
@@ -363,6 +329,7 @@ use (
 	./00ulib/math/tannakian
 	./00ulib/math/transforms
 	./00ulib/substrate/addressspace
+	./00ulib/substrate/archive
 	./00ulib/substrate/blake3
 	./00ulib/substrate/cas
 	./00ulib/substrate/codecs
@@ -375,6 +342,7 @@ use (
 	./00ulib/substrate/fastsort
 	./00ulib/substrate/fasttime
 	./00ulib/substrate/galois
+	./00ulib/substrate/hostos
 	./00ulib/substrate/net
 	./00ulib/substrate/primitives
 	./00ulib/substrate/purecrypto
@@ -384,6 +352,9 @@ use (
 	./00ulib/substrate/substrate-core
 	./00ulib/substrate/substrate-info
 	./00ulib/substrate/wasm
+	./00ulib/vendors/vendors-attestation
+	./00ulib/vendors/vendors-info
+	./00ulib/vendors/vendorstripe
 	./00ulib/wire/soverasure
 	./00ulib/wire/sovsketch
 	./00ulib/wire/sovtsig
@@ -397,6 +368,9 @@ use (
 	./00ulib/wire/wire-attestation
 	./00ulib/wire/wire-core
 	./00ulib/wire/wire-info
+	./00xper/emergencybackup/emergencybackup-attestation
+	./00xper/emergencybackup/emergencybackup-info
+	./00xper/emergencybackup/fleet-backup
 )
 
 replace (
