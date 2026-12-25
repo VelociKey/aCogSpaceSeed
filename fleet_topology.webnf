@@ -3017,6 +3017,67 @@ silo 00xper {
         module_path = "sov.fleet/xray" ;
         buildable = true ;
     }
+
+    family unifiedvisualarchitecture {
+        github_repo = "VelociKey/unifiedvisualarchitecture" ;
+        attestation_workspace = "unifiedvisualarchitecture-attestation" ;
+
+        workspace unifiedvisualarchitecture-info {
+            qualified_name = "unifiedvisualarchitecture/unifiedvisualarchitecture-info" ;
+            rel_path = "00xper/unifiedvisualarchitecture/unifiedvisualarchitecture-info" ;
+            module_path = "sov.fleet/unifiedvisualarchitecture-info" ;
+            buildable = true ;
+        }
+        workspace unifiedvisualarchitecture-attestation {
+            qualified_name = "unifiedvisualarchitecture/unifiedvisualarchitecture-attestation" ;
+            rel_path = "00xper/unifiedvisualarchitecture/unifiedvisualarchitecture-attestation" ;
+            module_path = "sov.fleet/unifiedvisualarchitecture-attestation" ;
+            buildable = true ;
+            tag = "attestation" ;
+        }
+        workspace visualgrammar {
+            qualified_name = "unifiedvisualarchitecture/visualgrammar" ;
+            rel_path = "00xper/unifiedvisualarchitecture/visualgrammar" ;
+            module_path = "sov.fleet/visualgrammar" ;
+            buildable = true ;
+        }
+        workspace vktheme {
+            qualified_name = "unifiedvisualarchitecture/vktheme" ;
+            rel_path = "00xper/unifiedvisualarchitecture/vktheme" ;
+            module_path = "sov.fleet/vktheme" ;
+            buildable = true ;
+        }
+        workspace avataron2d {
+            qualified_name = "unifiedvisualarchitecture/avataron2d" ;
+            rel_path = "00xper/unifiedvisualarchitecture/avataron2d" ;
+            module_path = "sov.fleet/avataron2d" ;
+            buildable = true ;
+        }
+        workspace avataron-spatial {
+            qualified_name = "unifiedvisualarchitecture/avataron-spatial" ;
+            rel_path = "00xper/unifiedvisualarchitecture/avataron-spatial" ;
+            module_path = "sov.fleet/avataron-spatial" ;
+            buildable = true ;
+        }
+        workspace avataron-server {
+            qualified_name = "unifiedvisualarchitecture/avataron-server" ;
+            rel_path = "00xper/unifiedvisualarchitecture/avataron-server" ;
+            module_path = "sov.fleet/avataron-server" ;
+            buildable = true ;
+        }
+        workspace avataron-client {
+            qualified_name = "unifiedvisualarchitecture/avataron-client" ;
+            rel_path = "00xper/unifiedvisualarchitecture/avataron-client" ;
+            module_path = "sov.fleet/avataron-client" ;
+            buildable = true ;
+        }
+        workspace avataron-bridge {
+            qualified_name = "unifiedvisualarchitecture/avataron-bridge" ;
+            rel_path = "00xper/unifiedvisualarchitecture/avataron-bridge" ;
+            module_path = "sov.fleet/avataron-bridge" ;
+            buildable = true ;
+        }
+    }
 }
 
 # ─── Silo: 01prod (1 workspace) ───

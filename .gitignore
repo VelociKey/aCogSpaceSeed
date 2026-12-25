@@ -264,6 +264,9 @@ hydrationcache/
 !/00xper/taxcalculation/
 /00xper/taxcalculation/*
 !/00xper/taxcalculation/.gitkeep
+!/00xper/unifiedvisualarchitecture/
+/00xper/unifiedvisualarchitecture/*
+!/00xper/unifiedvisualarchitecture/.gitkeep
 !/00xper/unify-unity/
 /00xper/unify-unity/*
 !/00xper/unify-unity/.gitkeep

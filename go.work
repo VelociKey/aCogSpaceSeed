@@ -1,6 +1,17 @@
 go 1.27.1
 
 use (
+	./00xper/unifiedvisualarchitecture/avataron-bridge
+	./00xper/unifiedvisualarchitecture/avataron-client
+	./00xper/unifiedvisualarchitecture/avataron-server
+	./00xper/unifiedvisualarchitecture/avataron-spatial
+	./00xper/unifiedvisualarchitecture/avataron2d
+	./00xper/unifiedvisualarchitecture/vktheme
+	./00xper/unifiedvisualarchitecture/visualgrammar
+	./00xper/unifiedvisualarchitecture/unifiedvisualarchitecture-info
+	./00xper/unifiedvisualarchitecture/unifiedvisualarchitecture-attestation
+	./00flow/unilangunichip/mathisa
+	./00flow/unilangunichip/grammar-math
 	./00flon/00flon-attestation
 	./00flon/00flon-info
 	./00flon/ingress/ingress-attestation
@@ -479,11 +490,13 @@ replace (
 	sov.fleet/unilangunichip/grammar-data v0.0.0 => C:\aCogSpaceSeed\00flow\unilangunichip\grammar-data
 	sov.fleet/unilangunichip/grammar-info v0.0.0 => C:\aCogSpaceSeed\00flow\unilangunichip\unilangunichip-info
 	sov.fleet/unilangunichip/grammar-language v0.0.0 => C:\aCogSpaceSeed\00flow\unilangunichip\grammar-language
+	sov.fleet/unilangunichip/grammar-math v0.0.0 => ./00flow/unilangunichip/grammar-math
 	sov.fleet/unilangunichip/grammar-microchip v0.0.0 => C:\aCogSpaceSeed\00flow\unilangunichip\grammar-microchip
 	sov.fleet/unilangunichip/grammar-migrate v0.0.0 => C:\aCogSpaceSeed\00flow\unilangunichip\grammar-migrate
 	sov.fleet/unilangunichip/grammar-platform v0.0.0 => C:\aCogSpaceSeed\00flow\unilangunichip\grammar-platform
 	sov.fleet/unilangunichip/grammar-ur v0.0.0 => C:\aCogSpaceSeed\00flow\unilangunichip\grammar-ur
 	sov.fleet/unilangunichip/grammar-use v0.0.0 => C:\aCogSpaceSeed\00flow\unilangunichip\grammar-use
+	sov.fleet/unilangunichip/mathisa v0.0.0 => ./00flow/unilangunichip/mathisa
 	sov.fleet/unilangunichip/nontrivial v0.0.0 => C:\aCogSpaceSeed\00flow\unilangunichip\nontrivial
 	sov.fleet/unilangunichip/whelm v0.0.0 => C:\aCogSpaceSeed\00flow\unilangunichip\whelm
 	sov.fleet/wellvm => C:\aCogSpaceSeed\00flow\unilangunichip\macroir
