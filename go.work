@@ -1,15 +1,6 @@
 go 1.27.1
 
 use (
-	./00xper/unifiedvisualarchitecture/avataron-bridge
-	./00xper/unifiedvisualarchitecture/avataron-client
-	./00xper/unifiedvisualarchitecture/avataron-server
-	./00xper/unifiedvisualarchitecture/avataron-spatial
-	./00xper/unifiedvisualarchitecture/avataron2d
-	./00xper/unifiedvisualarchitecture/vktheme
-	./00xper/unifiedvisualarchitecture/visualgrammar
-	./00xper/unifiedvisualarchitecture/unifiedvisualarchitecture-info
-	./00xper/unifiedvisualarchitecture/unifiedvisualarchitecture-attestation
 	./00flow/unilangunichip/mathisa
 	./00flow/unilangunichip/grammar-math
 	./00flon/00flon-attestation
@@ -84,8 +75,15 @@ use (
 	./00flow/assurance
 	./00flow/authorize
 	./00flow/avataron/avataron-attestation
+	./00flow/avataron/avataron-bridge
+	./00flow/avataron/avataron-client
 	./00flow/avataron/avataron-info
+	./00flow/avataron/avataron-server
+	./00flow/avataron/avataron-spatial
+	./00flow/avataron/avataron2d
 	./00flow/avataron/avataron3d
+	./00flow/avataron/visualgrammar
+	./00flow/avataron/vktheme
 	./00flow/casepreserve
 	./00flow/codeworld
 	./00flow/cosvkey
