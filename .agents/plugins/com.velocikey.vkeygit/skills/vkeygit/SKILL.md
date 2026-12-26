@@ -45,10 +45,18 @@ When the user asks for multi-file refactoring, compiler changes, or speculative 
    ```bash
    C:\aCogSpaceSeed\00flow\forge\97000-internal-toolchains\vkeygit.exe sandbox status -dir C:\aCogSpaceSeed\00flow\hydrationcache\c0990-ephemeral-scratch\sandboxes\laso-ws1
    C:\aCogSpaceSeed\00flow\forge\97000-internal-toolchains\vkeygit.exe sandbox diff -dir C:\aCogSpaceSeed\00flow\hydrationcache\c0990-ephemeral-scratch\sandboxes\laso-ws1
+   C:\aCogSpaceSeed\00flow\forge\97000-internal-toolchains\vkeygit.exe sandbox diff -dir C:\aCogSpaceSeed\00flow\hydrationcache\c0990-ephemeral-scratch\sandboxes\laso-ws1 --since-checkpoint
    C:\aCogSpaceSeed\00flow\forge\97000-internal-toolchains\vkeygit.exe sandbox list
    ```
-   - `status`, `diff`, `list`, and `merge --dry-run` never mutate sandbox HEAD or index.
-4. **Parallel Conflict Pre-Flight (Multi-Agent Swarms):**
+   - `status`, `diff`, `history`, `list`, and `merge --dry-run` never mutate sandbox HEAD or index.
+4. **In-Sandbox Checkpoints & Undoable Rollback (Long-Running Work):**
+   ```bash
+   C:\aCogSpaceSeed\00flow\forge\97000-internal-toolchains\vkeygit.exe sandbox checkpoint -dir C:\aCogSpaceSeed\00flow\hydrationcache\c0990-ephemeral-scratch\sandboxes\laso-ws1 -m "step 1 tests pass"
+   C:\aCogSpaceSeed\00flow\forge\97000-internal-toolchains\vkeygit.exe sandbox history -dir C:\aCogSpaceSeed\00flow\hydrationcache\c0990-ephemeral-scratch\sandboxes\laso-ws1
+   C:\aCogSpaceSeed\00flow\forge\97000-internal-toolchains\vkeygit.exe sandbox rollback -dir C:\aCogSpaceSeed\00flow\hydrationcache\c0990-ephemeral-scratch\sandboxes\laso-ws1
+   ```
+   - Checkpoints live strictly inside `.vkeysandbox` (origin repo still gets one clean squashed commit on `merge`), skip unchanged trees (no-op), exclude temporary secrets/oversized binaries, and `rollback` automatically saves an undoable pre-rollback safety checkpoint before restoring files.
+5. **Parallel Conflict Pre-Flight (Multi-Agent Swarms):**
    ```bash
    C:\aCogSpaceSeed\00flow\forge\97000-internal-toolchains\vkeygit.exe sandbox check-conflicts <sandbox_path_1> <sandbox_path_2>
    ```
