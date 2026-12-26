@@ -178,10 +178,13 @@ use (
 	./00flow/syntalist
 	./00flow/taskrelay
 	./00flow/taxonomy-guard
+	./00flow/tensor/client
 	./00flow/tensor/engine
+	./00flow/tensor/modelcompression
 	./00flow/tensor/modelgrammar
 	./00flow/tensor/models
 	./00flow/tensor/multimodal
+	./00flow/tensor/profiling
 	./00flow/tensor/tensor-acquisition
 	./00flow/tensor/tensor-attestation
 	./00flow/tensor/tensor-conduit
@@ -234,11 +237,9 @@ use (
 	./00flow/white3
 	./00flow/wpim
 	./00skim/00skim-info
-	./00skim/skim/manifold
 	./00skim/skim/skim-attestation
 	./00skim/skim/skim-client
 	./00skim/skim/skim-governance
-	./00skim/skim/skim-hybrid-client
 	./00skim/skim/skim-info
 	./00skim/skim/skim-library
 	./00skim/skim/skim-recover
