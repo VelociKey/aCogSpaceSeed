@@ -1441,11 +1441,11 @@ silo 00fora {
     }
 }
 
-# ─── Silo: 00skim (11 workspaces) ───
+# ─── Silo: 00skim (12 workspaces) ───
 silo 00skim {
     classification = platform ;
 
-    # --- Family: skim (10 workspaces) ---
+    # --- Family: skim (11 workspaces) ---
     family skim {
         github_repo = "VelociKey/skim" ;
         attestation_workspace = "attestation" ;
@@ -1498,6 +1498,12 @@ silo 00skim {
             qualified_name = "skim/skim-recover" ;
             rel_path = "00skim/skim/skim-recover" ;
             module_path = "sov.fleet/skim-recover" ;
+            buildable = true ;
+        }
+        workspace skim-sandbox {
+            qualified_name = "skim/skim-sandbox" ;
+            rel_path = "00skim/skim/skim-sandbox" ;
+            module_path = "sov.fleet/skim-sandbox" ;
             buildable = true ;
         }
         workspace skim-governance {
