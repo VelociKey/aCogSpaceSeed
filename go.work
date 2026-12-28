@@ -1,6 +1,7 @@
 go 1.27.1
 
 use (
+	./00xper/fedrails
 	./00flow/unilangunichip/mathisa
 	./00flow/unilangunichip/grammar-math
 	./00flon/00flon-attestation
