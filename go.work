@@ -21,7 +21,6 @@ use (
 	./00floo/00floo-attestation
 	./00floo/00floo-info
 	./00floo/afflume/afflume-attestation
-	./00floo/afflume/afflume-engine
 	./00floo/afflume/afflume-info
 	./00floo/afflume/afflume-receptors
 	./00floo/afflume/realization
