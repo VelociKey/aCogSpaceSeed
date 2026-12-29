@@ -243,6 +243,9 @@ hydrationcache/
 !/00xper/externalinterface/
 /00xper/externalinterface/*
 !/00xper/externalinterface/.gitkeep
+!/00xper/fedrails/
+/00xper/fedrails/*
+!/00xper/fedrails/.gitkeep
 !/00xper/habitat/
 /00xper/habitat/*
 !/00xper/habitat/.gitkeep

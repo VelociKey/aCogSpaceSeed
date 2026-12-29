@@ -1,6 +1,8 @@
 go 1.27.1
 
 use (
+	./00xper/fedrails/fedrails-info
+	./00xper/fedrails/fedrails-attestation
 	./00xper/vendorexploration/stripe-rail
 	./00xper/redoubt/verdict
 	./00xper/redoubt/containment
@@ -8,7 +10,7 @@ use (
 	./00xper/redoubt/redoubt-attestation
 	./00xper/redoubt/redoubt-info
 	./00xper/validatefinstack
-	./00xper/fedrails
+	./00xper/fedrails/fedrails-core
 	./00flow/unilangunichip/mathisa
 	./00flow/unilangunichip/grammar-math
 	./00flon/00flon-attestation
