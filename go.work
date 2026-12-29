@@ -1,6 +1,12 @@
 go 1.27.1
 
 use (
+	./00xper/vendorsandbox/braintree-sandbox
+	./00xper/vendorsandbox/stripe-sandbox
+	./00xper/vendorsandbox/sandbox-contract
+	./00xper/vendorsandbox/mercury-sandbox
+	./00xper/validatefinstack/validatefinstack-info
+	./00xper/validatefinstack/validatefinstack-attestation
 	./00xper/fedrails/fedrails-info
 	./00xper/fedrails/fedrails-attestation
 	./00xper/vendorexploration/stripe-rail
@@ -9,7 +15,7 @@ use (
 	./00xper/redoubt/falsifier
 	./00xper/redoubt/redoubt-attestation
 	./00xper/redoubt/redoubt-info
-	./00xper/validatefinstack
+	./00xper/validatefinstack/validatefinstack-core
 	./00xper/fedrails/fedrails-core
 	./00flow/unilangunichip/mathisa
 	./00flow/unilangunichip/grammar-math

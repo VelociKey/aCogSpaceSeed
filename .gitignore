@@ -273,6 +273,9 @@ hydrationcache/
 !/00xper/unify-unity/
 /00xper/unify-unity/*
 !/00xper/unify-unity/.gitkeep
+!/00xper/validatefinstack/
+/00xper/validatefinstack/*
+!/00xper/validatefinstack/.gitkeep
 !/00xper/vendorexploration/
 /00xper/vendorexploration/*
 !/00xper/vendorexploration/.gitkeep
