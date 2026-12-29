@@ -103,4 +103,5 @@ For specialized domain contracts, consult the authoritative rules:
 - **Sovereign `00ulib` Mandate & Zero-`stdcompat` Policy:** @.agents/rules/sovereign_00ulib_mandate.md
 - **Adversarial Plinth Security & PAL-Only OS Isolation:** @.agents/rules/adversarial_plinth_security.md
 - **Fix Pre-Existing Issues Immediately:** @.agents/rules/fix_preexisting_issues.md
+- **VelociKey Redoubt Defensive Falsification & Containment:** @.agents/rules/redoubt_guardrails.md
 </domain_rules_index>
