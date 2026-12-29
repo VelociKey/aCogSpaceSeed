@@ -41,7 +41,6 @@ use (
 	./00floo/company-portal/portal-gateway
 	./00floo/company-portal/portal-library
 	./00floo/company-portal/saas
-	./00floo/vaultline/catalog
 	./00floo/vaultline/certaffirm
 	./00floo/vaultline/filing
 	./00floo/vaultline/foresight
