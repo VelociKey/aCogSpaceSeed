@@ -1,6 +1,11 @@
 go 1.27.1
 
 use (
+	./00xper/redoubt/verdict
+	./00xper/redoubt/containment
+	./00xper/redoubt/falsifier
+	./00xper/redoubt/redoubt-attestation
+	./00xper/redoubt/redoubt-info
 	./00xper/validatefinstack
 	./00xper/fedrails
 	./00flow/unilangunichip/mathisa
@@ -40,7 +45,6 @@ use (
 	./00floo/vaultline/certaffirm
 	./00floo/vaultline/filing
 	./00floo/vaultline/foresight
-	./00floo/vaultline/ftl
 	./00floo/vaultline/guardian
 	./00floo/vaultline/identity
 	./00floo/vaultline/persona
@@ -146,7 +150,6 @@ use (
 	./00flow/parallizer
 	./00flow/plinth/agentbox
 	./00flow/plinth/basics
-	./00flow/plinth/dast-suite
 	./00flow/plinth/desktop
 	./00flow/plinth/fal
 	./00flow/plinth/filesystem

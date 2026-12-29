@@ -258,6 +258,9 @@ hydrationcache/
 !/00xper/npmresearch/
 /00xper/npmresearch/*
 !/00xper/npmresearch/.gitkeep
+!/00xper/redoubt/
+/00xper/redoubt/*
+!/00xper/redoubt/.gitkeep
 !/00xper/software-vendors/
 /00xper/software-vendors/*
 !/00xper/software-vendors/.gitkeep
