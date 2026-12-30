@@ -1,6 +1,7 @@
 go 1.27.1
 
 use (
+	./00flow/nautilus-bootstrap
 	./00xper/vendorsandbox/braintree-sandbox
 	./00xper/vendorsandbox/stripe-sandbox
 	./00xper/vendorsandbox/sandbox-contract
