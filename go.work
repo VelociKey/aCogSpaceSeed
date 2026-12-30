@@ -60,7 +60,6 @@ use (
 	./00floo/vaultline/replay
 	./00floo/vaultline/vaultline-attestation
 	./00floo/vaultline/vaultline-core
-	./00floo/vaultline/vaultline-hub
 	./00floo/vaultline/vaultline-info
 	./00floo/vaultline/vaultline-ingress
 	./00floo/vaultline/vaultline-studio
@@ -377,7 +376,6 @@ use (
 	./00ulib/substrate/wasm
 	./00ulib/vendors/vendors-attestation
 	./00ulib/vendors/vendors-info
-	./00ulib/vendors/vendorstripe
 	./00ulib/wire/soverasure
 	./00ulib/wire/sovsketch
 	./00ulib/wire/sovtsig
