@@ -14,7 +14,6 @@
     "rules/vkeygit_sandbox.md",
     "rules/vkeygit_vcs_routing.md"
   ],
-  "hooks": "hooks.json",
   "capabilities": [
     "sub_millisecond_sandboxing",
     "ephemeral_scratch_hydration",

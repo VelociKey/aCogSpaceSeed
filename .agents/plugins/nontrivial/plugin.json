@@ -9,7 +9,6 @@
   "entrypoint": "bin/nontrivial-windows-amd64.exe",
   "skills": ["skills/nontrivial"],
   "rules": ["rules/nontrivial_security.md"],
-  "hooks": "hooks.json",
   "capabilities": [
     "sub_millisecond_ast_audit",
     "prompt_injection_firewall",
