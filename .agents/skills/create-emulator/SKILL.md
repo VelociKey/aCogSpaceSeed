@@ -37,5 +37,5 @@ When this skill is invoked, execute the following:
 3. **Verify and Compile:**
    * Run the rehydrator tool on the generated workspace:
      ```bash
-     C:/aCogSpaceSeed/00flow/hydration/int-rehydrator.exe -workspace emulator-<name> -local-only
+     C:/aCogSpaceSeed/00flow/forge/96000-internal-executables/realize.exe -workspace emulator-<name> -stage-only
      ```

@@ -214,7 +214,7 @@ Upon passing all four gates:
 ### Stage 6: Metabolic Pruning & Fleet Attestation
 
 1. **Metabolic Pruning:**
-   - Purge ephemeral scratch sandboxes (`00flow/hydrationcache/c0990-ephemeral-scratch/sandboxes/`).
+   - Purge ephemeral scratch sandboxes (`~/.velocikey/sandboxes/`).
    - Remove temporary A/B diagnostic traces and old binaries.
 2. **Family Attestation Update:**
    - Re-run the family attestation suite in `<family>/attestation/`:
@@ -288,7 +288,7 @@ In $< 50\text{ ms}$, `PromoteTwin`:
 
 | Family Archetype | Concrete Examples | Primary Catastrophic Risk | Specialized Gate Requirements |
 | :--- | :--- | :--- | :--- |
-| **I. Compilers & Toolchains** | `00flow/nautilus`, `00flow/fab-aides`, `00flow/hydration` | Self-hosting stranding, broken Macro-IR lowering | **Gate D Mandatory:** Self-compilation fixed-point invariance test; Stage 0 Forge harness binding. |
+| **I. Compilers & Toolchains** | `00flow/unilangunichip/nautilus`, `00flow/fab-aides`, `00flow/velocikeydev/hydration`, `00flow/velocikeydev/nautilus-bootstrap` | Self-hosting stranding, broken Macro-IR lowering | **Gate D Mandatory:** Self-compilation fixed-point invariance test; Stage 0 Forge harness binding. |
 | **II. Low-Level Substrates & Memory Arenas** | `00ulib/substrate`, `00flow/plinth`, `00flow/adaptivelock` | Page fault panics, cacheline false sharing, GC regression | **Stage A/B Separation:** In-memory test shim $\to$ FileBacked mmap extent; `-gcflags="-m"` zero-allocation audit. |
 | **III. Network & Routing Protocols** | `00flon/ingress`, `00flon/transport`, SACP Daemons | Framing corruption, packet drops, head-of-line blocking | **Zero-Copy SACP Loopback:** Framing parity test over loopback QUIC/UDP stream; wire codec verification. |
 | **IV. Domain & Commercial Financial Engines** | `00floo/commerce`, `00floo/vaultline`, ISO 20022 | Rounding divergence, transaction desynchronization | **Sub-Atto Metrology:** $10^{-18}$ precision ledger audit, GAAP invariant verification, deterministic event replay. |
