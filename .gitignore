@@ -147,6 +147,9 @@ hydrationcache/
 !/00flow/unilangunichip/
 /00flow/unilangunichip/*
 !/00flow/unilangunichip/.gitkeep
+!/00flow/velocikeydev/
+/00flow/velocikeydev/*
+!/00flow/velocikeydev/.gitkeep
 !/00flow/weather/
 /00flow/weather/*
 !/00flow/weather/.gitkeep

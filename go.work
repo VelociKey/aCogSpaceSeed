@@ -1,7 +1,9 @@
 go 1.27.1
 
 use (
-	./00flow/nautilus-bootstrap
+	./00flow/velocikeydev/velocikeydev-info
+	./00flow/velocikeydev/velocikeydev-attestation
+	./00flow/velocikeydev/nautilus-bootstrap
 	./00xper/vendorsandbox/braintree-sandbox
 	./00xper/vendorsandbox/stripe-sandbox
 	./00xper/vendorsandbox/sandbox-contract
@@ -124,7 +126,7 @@ use (
 	./00flow/hotcross
 	./00flow/hotcross-attestation
 	./00flow/humanity_frontier_benchmarks
-	./00flow/hydration
+	./00flow/velocikeydev/hydration
 	./00flow/ingestion
 	./00flow/introspect-conformance
 	./00flow/introspect-diagnostics
