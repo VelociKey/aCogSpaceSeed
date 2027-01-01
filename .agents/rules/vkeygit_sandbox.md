@@ -4,7 +4,7 @@
 > **RULE: SPECULATIVE MODIFICATIONS MUST USE EPHEMERAL SANDBOXES (`com.velocikey.vkeygit` / `skim-sandbox` v2.0)**
 
 1. **Scenario A / B / C Selection Contract (Zero Active Workspace Blast Radius):**
-   When executing multi-file refactors, experimental compiler optimizations, or risky AST mutations, agents MUST select the matching ephemeral sandbox topology under `00flow/hydrationcache/c0990-ephemeral-scratch/sandboxes/`:
+   When executing multi-file refactors, experimental compiler optimizations, or risky AST mutations, agents MUST select the matching ephemeral sandbox topology under `~/.velocikey/sandboxes/` (`%USERPROFILE%\.velocikey\sandboxes\`; `00flow/hydrationcache/c0990-ephemeral-scratch/sandboxes/` was the legacy pre-v2 path):
 
    | Scenario | When Agent MUST Choose It | Creation Command | Build / Test | Merge Protocol |
    | :--- | :--- | :--- | :--- | :--- |
